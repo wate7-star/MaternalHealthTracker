@@ -1,0 +1,25 @@
+# Ignore system and temp files
+AppData/
+*.log
+*.tmp
+*.ldb
+*.lock
+
+# Ignore browser extension junk
+**/Google/Chrome/User Data/
+
+# Common OS junk
+.DS_Store
+Thumbs.db
+
+# Node & build junk
+node_modules/
+dist/
+build/
+.cache/
+.expo/
+.expo-shared/
+
+# IDE files
+.vscode/
+.idea/
